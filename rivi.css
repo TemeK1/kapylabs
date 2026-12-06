@@ -31,3 +31,7 @@
 
 /* End the formats section at the final table row. */
 #formats{padding-bottom:0}#formats .feature-comparison tbody tr:last-child>*{border-bottom:0}
+
+/* Four reader modes share an even grid on larger screens. */
+.reading-mode-notes{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){.reading-mode-notes{grid-template-columns:1fr}}
